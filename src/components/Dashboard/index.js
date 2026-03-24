@@ -407,7 +407,7 @@ const Dashboard = () => {
 
     const onRenderProduct = (item) => {
         console.log(item)
-        const { image, name, description, price } = item
+        const { image, name, price } = item
         //                <p className="product-des">{description}</p>
 
         return (

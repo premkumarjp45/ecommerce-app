@@ -4,9 +4,7 @@ import Dashboard from "./components/Dashboard"
 import Navbar from "./components/Navbar"
 import './App.css';
 import Profile from "./components/Profile"
-import Clothing from "./components/Clothing"
-import Footwear from "./components/Footwear"
-import Electronics from "./components/Electronics"
+
 import Register from "./components/Register"
 
 
