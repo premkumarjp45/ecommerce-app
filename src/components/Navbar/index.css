@@ -1,0 +1,68 @@
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.title {
+    color: black;
+    font-family: "Roboto Flex";
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.menu-button {
+    cursor: pointer;
+    outline: none;
+    border-width: 0px;
+    background-color: transparent;
+}
+
+.menu-icon {
+    width: 30px;
+    height: 30px;
+
+}
+
+.list-of-items {
+    padding: 10px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.link {
+    text-decoration: none;
+    color: gray;
+
+}
+
+.nav-items {
+    display: none;
+}
+
+@media screen and (min-width:576px) {
+    .navbar-container {
+        padding: 20px;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .nav-items {
+        display: flex;
+        gap: 15px;
+    }
+
+    .list-of-items {
+        display: none;
+    }
+
+}
